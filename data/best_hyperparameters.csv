@@ -1,0 +1,5 @@
+,learning_rate,max_depth,max_iter,depth,iterations,n_estimators,num_leaves
+HistGradientBoosting,0.01,3.0,100.0,,,,
+CatBoost,0.01,,,4.0,200.0,,
+XGBoost,0.01,3.0,,,,100.0,
+LightGBM,0.01,,,,,100.0,31.0

@@ -1,0 +1,11 @@
+data/*
+!data/README.md
+!data/best_hyperparameters.csv
+!data/Feature_Selection_Results_*.csv
+!data/modeling_*_results.csv
+!data/modeling_fs results.xlsx
+!data/OASIS_Description.xlsx
+!data/oasis_columns.xlsx
+__pycache__/
+*.pyc
+.env
